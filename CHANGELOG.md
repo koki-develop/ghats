@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.4](https://github.com/koki-develop/ghats/compare/v0.10.3...v0.10.4) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update dependency yaml to v2.9.1 ([#149](https://github.com/koki-develop/ghats/issues/149)) ([b14e70a](https://github.com/koki-develop/ghats/commit/b14e70a708c51f6fdf164ed3181cbc2edbe5b515))
+
 ## [0.10.3](https://github.com/koki-develop/ghats/compare/v0.10.2...v0.10.3) (2025-08-31)
 
 
